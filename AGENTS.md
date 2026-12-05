@@ -18,7 +18,8 @@ Selecione dinamicamente as skills instaladas conforme as necessidades do projeto
 - **Archify** (`$archify`) para arquitetura e diagramas interativos. Use `$archify-pr` para explicar visualmente mudanças em um PR quando solicitado. [archify explainer: on-demand] [archify pr: on-demand]
 - **Diagram Design** (`$diagram-design`) para diagramas editoriais e comunicação visual.
 - **Frontend Slides** (`$frontend-slides`) para apresentações e experiências narrativas.
-- **Design sem cara de IA** (`$design-sem-cara-de-ia`) para definir a identidade visual antes do layout, adaptar escolhas ao briefing e revisar a proposta.
+
+**Skill opcional:** use **Design sem cara de IA** (`$design-sem-cara-de-ia`) somente quando a pessoa pedir expressamente. Exclua-a da seleção automática em todos os modos e especializações.
 
 Escolha apenas as skills relevantes para cada tarefa. Quando houver sobreposição, escolha uma direção artística principal e use as demais para resolver questões específicas.
 
