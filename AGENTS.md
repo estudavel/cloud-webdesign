@@ -21,6 +21,8 @@ Selecione dinamicamente as skills instaladas conforme as necessidades do projeto
 
 **Skill opcional:** use **Design sem cara de IA** (`$design-sem-cara-de-ia`) somente quando a pessoa pedir expressamente. Exclua-a da seleção automática em todos os modos e especializações.
 
+**Higgsfield Websites** (`$higgsfield-websites`) é uma opção de uso explícito para projetos que escolhem a plataforma Higgsfield. Preserve a hospedagem indicada no briefing. Execute criação remota, geração com créditos ou deploy apenas quando a pessoa autorizar essas ações para o projeto.
+
 Escolha apenas as skills relevantes para cada tarefa. Quando houver sobreposição, escolha uma direção artística principal e use as demais para resolver questões específicas.
 
 ## Processo criativo obrigatório
