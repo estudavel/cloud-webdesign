@@ -35,6 +35,8 @@ Foram feitas as seguintes adaptações no checkout.
 
 ## Uso e verificação no Cloud
 
+A [suíte de verificação do ambiente web](tools/web-dev/README.md) documenta as ferramentas e reproduz os builds e testes de navegador da preparação do Cloud.
+
 As skills de orientação funcionam com os arquivos incluídos. Para carregar a configuração opcional dos scripts visuais, rode na raiz do repositório.
 
 ```bash

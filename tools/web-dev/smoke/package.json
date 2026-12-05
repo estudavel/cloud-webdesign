@@ -1,0 +1,28 @@
+{
+  "name": "codex-cloud-web-smoke",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:next": "next dev next --hostname 127.0.0.1 --port 3000",
+    "dev:vite": "vite vite --host 127.0.0.1 --port 5173 --strictPort",
+    "serve:static": "python3 -m http.server 4173 --bind 127.0.0.1 --directory static",
+    "typecheck": "tsc --noEmit --project vite/tsconfig.json",
+    "build": "vite build vite && next build next",
+    "start:next": "next start next --hostname 127.0.0.1 --port 3000",
+    "preview:vite": "vite preview vite --host 127.0.0.1 --port 5173 --strictPort",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.1"
+  }
+}

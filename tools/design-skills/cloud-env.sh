@@ -4,6 +4,9 @@ design_cache_dir="$(cd -- "$design_tools_dir/../.." && pwd -P)/.cache/design-ski
 mkdir -p "$design_cache_dir/chromium-config"
 
 export npm_config_cache="$design_cache_dir/npm"
+export XDG_CACHE_HOME="$design_cache_dir/xdg"
+export XDG_DATA_HOME="$design_cache_dir/data"
+export XDG_STATE_HOME="$design_cache_dir/state"
 export PIP_CACHE_DIR="$design_cache_dir/pip"
 export XDG_CONFIG_HOME="$design_cache_dir/chromium-config"
 export CODEX_CHROMIUM_EXECUTABLE="${CODEX_CHROMIUM_EXECUTABLE:-$(command -v chromium)}"
