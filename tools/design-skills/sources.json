@@ -83,5 +83,13 @@
     "skills": [
       "frontend-slides"
     ]
+  },
+  {
+    "repository": "https://github.com/scillapinheiro/design-without-ai-look",
+    "commit": "79d71d11e78ff03a7a498da3da35fedd4494832c",
+    "version": "1.0.0",
+    "skills": [
+      "design-sem-cara-de-ia"
+    ]
   }
 ]
