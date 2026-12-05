@@ -11,6 +11,12 @@ allowed-tools: Bash
 
 # Higgsfield website builder (CLI) — three product types, three flows
 
+## Overlays do Creative Web Studio
+
+Neste repositório, siga o protocolo em [Prévia Web](../../../PREVIA-WEB.md). Ele vale para a apresentação de opções, a prévia antes da publicação e a autorização de ações externas, inclusive quando as referências descrevem um padrão diferente. Quando oferecer uma escolha de direção ou de movimento, entregue exemplos visuais antes de pedir a decisão. A comparação inicial pode ser feita localmente em HTML/CSS com imagens autorizadas ou placeholders, sem exigir criação remota, créditos ou publicação.
+
+Para o trabalho final, execute localmente e mostre capturas reais de desktop e mobile. Entregue um link de prévia somente se o usuário puder abri-lo. Aguarde autorização para operações externas. Se CLI, login ou cota bloquearem a plataforma, entregue o que já puder visualizar localmente e identifique o bloqueio.
+
 You drive the whole lifecycle through the **Higgsfield CLI** (`higgsfield
 website …`), then edit code on the local filesystem with `git` + `bun`. You are
 building ONE per-website Cloudflare Worker: a **React 19 + TanStack Start** app,
@@ -111,11 +117,10 @@ are rejected — if that happens, try a close variant.
 ## Pick the path, then follow ONE flow end-to-end
 
 1. Resolve the `--type` (ask the user if unclear — it's their choice). In the
-   SAME first question, also ask whether they want to **publish it to the
-   Higgsfield community feed (marketplace)** when it's ready (yes/no). Remember
-   the answer: if yes, publish automatically at the end (after deploy +
-   metadata), no need to ask again; if no, only deploy. Don't block the build
-   on it.
+   initial review, explain the difference between a private review, a public
+   deploy, and a listing on the community feed. Keep working locally unless
+   the user has authorized the particular external action. Do not treat choosing
+   an art direction or invoking the skill as permission to deploy or list it.
 2. Read the matching flow and follow it — it is the complete workflow for that
    type, including its own references, hard rules, editing map, and
    deploy/publish gates:

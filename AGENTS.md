@@ -30,13 +30,13 @@ Escolha apenas as skills relevantes para cada tarefa. Quando houver sobreposiç�
 Para novos projetos ou grandes reformulações:
 
 1. Analise o segmento, o público, a marca e os objetivos.
-2. Explore pelo menos três direções artísticas estruturalmente diferentes.
+2. Explore pelo menos três direções artísticas estruturalmente diferentes e mostre uma amostra visual da página inicial de cada uma antes de pedir uma escolha. Siga [Prévia Web](PREVIA-WEB.md).
 3. Defina um DNA visual exclusivo.
 4. Determine tipografia, composição, cores, texturas, ritmo e linguagem de movimento.
 5. Escolha uma direção coerente com os objetivos do projeto.
 6. Implemente a interface.
 7. Execute o site no navegador.
-8. Capture screenshots em desktop e mobile.
+8. Entregue um link de prévia acessível quando disponível e mostre screenshots reais do site em desktop e mobile. Se o link não estiver disponível, entregue as capturas e um artefato HTML quando viável.
 9. Realize uma avaliação crítica visual.
 10. Corrija os problemas encontrados e valide novamente.
 

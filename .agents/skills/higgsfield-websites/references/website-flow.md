@@ -236,6 +236,8 @@ deploy with a failing item.
 
 ### Phase 6 — Deploy
 
+Creative Web Studio override: before this phase, use the local running build to deliver actual desktop and mobile screenshots and a user-accessible preview or HTML demonstrator when available. Stop at the review stage unless the user authorized a public deploy. Listing in the community feed requires its own explicit authorization.
+
 0. `bun run typecheck` once, from `app/` — ~15s locally vs a failed deploy
    round-trip plus a fix-and-redeploy loop. Fix what it finds, then deploy.
    This is the ONE pre-deploy local check; do not also run `bun run build`
