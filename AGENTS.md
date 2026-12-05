@@ -88,3 +88,15 @@ Preserve as funcionalidades existentes, proteja credenciais e respeite licenças
 Solicite autorização específica quando precisar publicar, anexar ou enviar conteúdo a serviços externos ou ativar hooks.
 
 Escolha tecnologias conforme os requisitos do projeto, evitando bibliotecas desnecessárias. Priorize resultados visualmente memoráveis, tecnicamente sólidos e fáceis de manter.
+
+## Social Media Studio
+
+Consulte [SOCIAL-MEDIA-SKILLS.md](SOCIAL-MEDIA-SKILLS.md) para versões, exemplos e dependências.
+
+
+- Use `social` ou `content-strategy` no planejamento e `batch-content-plan` ou `content-calendar` no calendário.
+- Para texto, escolha a skill pelo formato. Revise o texto aprovado pela marca antes de diagramar.
+- Use `instagram-carousel-skill` para carrosséis com sequência editorial e `instagram-skill` para posts estáticos, Stories e outros fluxos visuais. Escolha um renderizador por peça.
+- Trabalhe com rascunhos e arquivos locais no ambiente remoto. Antes de rodar scripts fornecidos por terceiros, confira o código, as dependências e as entradas. Use apenas arquivos autorizados.
+- Aguarde autorização explícita antes de conectar contas, enviar arquivos para terceiros, publicar ou agendar conteúdo, responder em nome do cliente, ativar anúncios ou gastar orçamento. Os scripts de upload, agendamento e conectores externos são opcionais e ficam fora do fluxo padrão.
+- Confira acessibilidade, ortografia, contraste, identidade visual e dados das peças. Identifique exemplos fictícios e informe os testes executados e as limitações.
