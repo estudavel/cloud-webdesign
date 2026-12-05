@@ -12,6 +12,8 @@ Selecione dinamicamente as skills instaladas conforme as necessidades do projeto
 
 - **UI/UX Pro Max** (`$ui-ux-pro-max`) para pesquisa, planejamento, UX e design system.
 - **Taste Skill** (`$design-taste-frontend`) para direção artística e criatividade visual.
+- **Frontend Design** (`$frontend-design`) para direção visual, tipografia e composição de interfaces. Escolha esta skill ou Taste como direção principal conforme o briefing.
+- **Web Design Guidelines** (`$web-design-guidelines`) para revisar a implementação, com foco em acessibilidade, interação e UX, usando a referência versionada da skill.
 - **Hallmark** (`$hallmark`) para identidade visual e prevenção de padrões genéricos.
 - **Impeccable** (`$impeccable`) para refinamento, auditoria e crítica de design.
 - **Emil Kowalski Skills** para animações e microinterações. Use `$animate`, `$choreograph` ou `$gestures` conforme a necessidade. Consulte `$ask-emil` quando precisar escolher um módulo.
