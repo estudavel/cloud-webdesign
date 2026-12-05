@@ -1,0 +1,6 @@
+{
+  "name": "codex-pnpm-smoke",
+  "private": true,
+  "scripts": { "test": "node check.cjs" },
+  "dependencies": { "picocolors": "1.1.1" }
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "commit": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f",
+    "version": "2.5.0 (CLI do commit)",
+    "skills": [
+      "ui-ux-pro-max"
+    ]
+  },
+  {
+    "repository": "https://github.com/Leonxlnx/taste-skill",
+    "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "version": "2.5.1",
+    "skills": [
+      "design-taste-frontend"
+    ]
+  },
+  {
+    "repository": "https://github.com/Nutlope/hallmark",
+    "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "version": "2.0.0",
+    "skills": [
+      "hallmark"
+    ]
+  },
+  {
+    "repository": "https://github.com/pbakaus/impeccable",
+    "commit": "fd00b34ef636a3b69b82e500b18370664dc9274e",
+    "version": "4.13.1 (engine 0.1.35)",
+    "skills": [
+      "impeccable"
+    ]
+  },
+  {
+    "repository": "https://github.com/emilkowalski/skills",
+    "commit": "f2a50de0df80919bea4a498af1c7d2b38bce5ebf",
+    "version": "sem versão numérica declarada",
+    "skills": [
+      "animate",
+      "animate-expo",
+      "animation-performance",
+      "animation-vocabulary",
+      "apple-design",
+      "ask-emil",
+      "ask-sonner",
+      "break-ui",
+      "choreograph",
+      "emil-design-eng",
+      "find-animation-opportunities",
+      "fix-layout-shift",
+      "gestures",
+      "improve-animations",
+      "learn-taste",
+      "mobile-native",
+      "pick-ui-library",
+      "prototype",
+      "remove-animations",
+      "review-animations",
+      "write-swift"
+    ]
+  },
+  {
+    "repository": "https://github.com/tt-a1i/archify",
+    "commit": "a6bc02e150bc12c9394433d16fb063d03a046769",
+    "version": "3.3.4 (metadados 3.3)",
+    "skills": [
+      "archify",
+      "archify-pr"
+    ]
+  },
+  {
+    "repository": "https://github.com/cathrynlavery/diagram-design",
+    "commit": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+    "version": "2.6.192 (metadados 2.6)",
+    "skills": [
+      "diagram-design"
+    ]
+  },
+  {
+    "repository": "https://github.com/zarazhangrui/frontend-slides",
+    "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
+    "version": "2.1.0 (manifesto)",
+    "skills": [
+      "frontend-slides"
+    ]
+  },
+  {
+    "repository": "https://github.com/scillapinheiro/design-without-ai-look",
+    "commit": "79d71d11e78ff03a7a498da3da35fedd4494832c",
+    "version": "1.0.0",
+    "skills": [
+      "design-sem-cara-de-ia"
+    ]
+  }
+]
