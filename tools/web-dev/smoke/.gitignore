@@ -5,3 +5,4 @@ results/
 *.tsbuildinfo
 
 next-env.d.ts
+/next/AGENTS.md
